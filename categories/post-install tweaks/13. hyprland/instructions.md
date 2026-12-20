@@ -1,5 +1,5 @@
 # Preface
-This is an opinionated install, but clean of garbage configs that you'd have to hunt down as I list every manually modified directory, you can either skip KDE and come here (in which case, you're on your own), or proceed after picking KDE during the installation. Note that I use a different clipboard manager (`clipse`) to what DMS provides, but provide both, thus if you want to use the builtin one then take a look at its wiki and omit this package.
+This is an opinionated install, but clean of garbage configs that you'd have to hunt down as I list every manually modified directory, you can either skip KDE and come here (in which case, you're on your own), or proceed after picking KDE during the installation. Note that I use a different clipboard manager (`clipse`) to what Dux Modular Shell (DMS) provides, but provide both, thus if you want to use the built-in one then take a look at its wiki and omit this package.
 
 # Directories modified manually (for easy cleanup)
 `~/.config/hypr/*`\
@@ -32,9 +32,14 @@ yay
 And restart if necessary.
 ### Open a terminal and type:
 ```sh
-yay -S --needed hyprland quickshell dms-shell dgop cava wl-clipboard kitty koko qt6ct-kde xdg-desktop-portal-hyprland xdg-desktop-portal-gtk hyprpolkitagent hyprpicker yazi grim slurp udiskie hyprshot clipse dconf-editor
+yay -S --needed hyprland quickshell dux-shell-git dgop cava wl-clipboard kitty koko qt6ct-kde xdg-desktop-portal-hyprland xdg-desktop-portal-gtk hyprpolkitagent hyprpicker yazi grim slurp udiskie hyprshot clipse dconf-editor
 ```
-This will install all the packages that I use (you can add your own later, or remove ones you don't want, but keep in mind `dms`'s dependencies).
+This will install all the packages that I use (you can add your own later, or remove ones you don't want, but keep in mind `DMS`'s dependencies). You will be prompted to pick which `dux-qt-runtime` you want for DMS:
+1. `-bin` is pre-compiled release
+2. `-git` you compile yourself—latest commit
+3. no extension you compile yourself the release version
+
+pick one of these.
 
 Note that you may also want `nwg-look` (theming) and `dconf-editor` (other stuff such as removing menu buttons, for example) to customize GTK apps, alternatively re-log back into KDE and change GTK looks there.
 
@@ -118,7 +123,7 @@ this will copy the relevant paths to root's configs.
 2. If you want to change the cursor theme, you have to do so in both the hyprland `input.lua` config, as well as in `~/.local/share/icons/default/index.theme` (for XWayland apps).
 
 3. If you want to autostart programs/scripts, you can use KDE settings autostart to add them in, or add them into the autostart section of the hyprland config. What I personally enable, is provided.
-### DMS
+### Dux Modular Shell
 1. Open the settings menu, and go to `Dock & Launcher -> Launcher -> Launch Prefix`. In the field put `exec-app`. This is the prefix that will run everything through SystemD in its own neatly-named services. If you wish to edit its functionality, simply open it (`~/.local/bin/exec-app`) in a text editor, as it is a bash script.
 #### (snaps are untested, if you have issues, then catch their naming and modify the script by attempting to follow what is done for flatpaks (aka omit the entire formatting) instead)
 

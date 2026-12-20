@@ -1,5 +1,7 @@
 # Preface
 Some things are unfortunately misconfigured or absent in Cachy (though rare) or things simply migrate to new things for new users, but leave existing users to manage this by themselves.
+---
+<details><summary><strong>Outdated</strong></summary>
 Such are the wrong phonon backend on older installs, or the lack of codecs. This shouldn't be the case on newer installs, but in case it is, open the terminal and run:
 
 ```sh
@@ -13,7 +15,14 @@ phononsettings
 ```
 
 And configure it to use the vlc backend, on some apps (such as kalarm) you need to do this in its settings, so keep an eye out for that.
+</details>
 
+If you did this, reverse it as it is no longer needed:
+```sh
+yay -Rns vlc-plugins-all phonon-qt6-vlc
+```
+
+---
 ### Jack:
 Open the terminal and run:
 ```sh
