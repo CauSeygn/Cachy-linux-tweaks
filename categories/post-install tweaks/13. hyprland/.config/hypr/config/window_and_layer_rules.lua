@@ -119,7 +119,7 @@ hl.window_rule({
 hl.window_rule({
     name = "koko-hyprshot",
     match = {
-        initial_title = "^(.*)(hyprshot.png — Photos)$",
+        initial_title = "^(.*)(hyprshot.png —)(.*)$",
     },
     float = true,
     move = {"(monitor_w*0.245)", "(monitor_h*0.01)"},
